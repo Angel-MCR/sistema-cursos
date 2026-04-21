@@ -9,12 +9,12 @@ app.get('/', (req, res) => {
     <html lang="es">
     <head>
         <meta charset="UTF-8">
-        <title>Sistema de Pacientes</title>
+        <title>Sistema de Cursos</title>
         <style>
             body {
                 margin: 0;
                 font-family: Arial, sans-serif;
-                background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+                background: linear-gradient(135deg, #141e30, #243b55);
                 color: #fff;
                 display: flex;
                 justify-content: center;
@@ -40,7 +40,7 @@ app.get('/', (req, res) => {
             h1 {
                 font-size: 20px;
                 margin-bottom: 10px;
-                color: #00e5ff;
+                color: #00c6ff;
             }
 
             .sub {
@@ -69,14 +69,14 @@ app.get('/', (req, res) => {
     <body>
 
         <div class="card">
-            <h1> Sistema de Registro de Pacientes</h1>
+            <h1> Sistema de Registro de Cursos</h1>
             <p class="sub">Funcionando correctamente</p>
 
             <div class="info">
-                <p><strong> Nombre:</strong> María López</p>
-                <p><strong> Edad:</strong> 32 años</p>
-                <p><strong> Diagnóstico:</strong> Gripe</p>
-                <p><strong> Estado:</strong> <span class="estado">Estable</span></p>
+                <p><strong> Curso:</strong> Programación Web</p>
+                <p><strong> Duración:</strong> 3 meses</p>
+                <p><strong> Instructor:</strong> Carlos Gómez</p>
+                <p><strong> Estado:</strong> <span class="estado">Activo</span></p>
             </div>
         </div>
 
@@ -87,5 +87,5 @@ app.get('/', (req, res) => {
 
 // Iniciar servidor
 app.listen(PORT, () => {
-    console.log(`Servidor corriendo en http://localhost:${PORT}`);
+    console.log("Servidor corriendo en http://localhost:" + PORT);
 });
